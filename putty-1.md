@@ -1,5 +1,5 @@
-1st
-downlode putty >  inatall > run 
+# 1st
+## downlode putty >  inatall > run 
 <img width="672" height="609" alt="image" src="https://github.com/user-attachments/assets/844290db-26b9-4028-8b3e-268757d44e4b" />
 2nd
 type - host nane/ip Address 
